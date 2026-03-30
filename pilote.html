@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilote Gratuit ETIK-ID — Testez sur votre résidence sans engagement</title>
+  <meta name="description" content="Testez ETIK-ID sur une résidence pilote. Installation en 48h, sans engagement. Mesurez l'impact avant tout déploiement sur votre parc.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <div class="nav-logo-icon">E</div>
+      <div class="nav-logo-text">
+        <div class="nav-logo-name">ETIK-ID</div>
+        <div class="nav-logo-tagline">L'Étiquette Intelligente</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="solution.html" class="nav-link">Solution</a>
+      <a href="tarifs.html" class="nav-link">Tarifs</a>
+      <div class="nav-dropdown">
+        <span class="nav-link" style="cursor:pointer;">Pour qui ▾</span>
+        <div class="nav-dropdown-menu">
+          <a href="promoteurs.html" class="dropdown-item">🔧 Promoteurs</a>
+          <a href="bailleurs.html" class="dropdown-item">🏢 Bailleurs</a>
+          <a href="syndics.html" class="dropdown-item">📋 Syndics</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <a href="#" class="nav-login">Se connecter</a>
+      <a href="pilote.html" class="btn btn-primary active">Demander un pilote →</a>
+      <button class="nav-hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-mobile-menu">
+  <a href="../index.html" class="nav-mobile-link">Accueil</a>
+  <a href="solution.html" class="nav-mobile-link">Solution</a>
+  <a href="tarifs.html" class="nav-mobile-link">Tarifs</a>
+  <a href="promoteurs.html" class="nav-mobile-link">Promoteurs</a>
+  <a href="bailleurs.html" class="nav-mobile-link">Bailleurs</a>
+  <a href="syndics.html" class="nav-mobile-link">Syndics</a>
+</div>
+
+<!-- HERO PILOTE -->
+<section class="pilot-hero">
+  <div class="container container-sm">
+    <div class="animate-on-scroll">
+      <div class="section-label section-label-white">SANS ENGAGEMENT</div>
+      <h1>Testez ETIK-ID sur une résidence.<br>Sans engagement.</h1>
+      <p>Commencez par un pilote sur une entrée ou une résidence de votre choix.
+      Installation en 48h. Résultats visibles immédiatement.
+      Votre équipe valide avant tout déploiement sur votre parc.</p>
+    </div>
+    <div class="pilot-steps animate-on-scroll">
+      <div class="pilot-step">
+        <div class="pilot-step-icon">🎯</div>
+        <div class="pilot-step-title">Périmètre réduit</div>
+        <div class="pilot-step-desc">Commencez par une seule entrée ou un seul immeuble. Pas de déploiement massif d'emblée.</div>
+      </div>
+      <div class="pilot-step">
+        <div class="pilot-step-icon">⚡</div>
+        <div class="pilot-step-title">En 48h chrono</div>
+        <div class="pilot-step-desc">Nos équipes installent. Vous constatez immédiatement la différence visuelle.</div>
+      </div>
+      <div class="pilot-step">
+        <div class="pilot-step-icon">✓</div>
+        <div class="pilot-step-title">Zéro engagement</div>
+        <div class="pilot-step-desc">Vous validez, vous décidez. La suite ne dépend que des résultats observés.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE + RÉASSURANCE -->
+<section class="pilot-form-section">
+  <div class="container">
+    <div class="grid-2" style="gap:56px;align-items:start;">
+      <!-- Formulaire -->
+      <div class="animate-on-scroll">
+        <div class="form-box">
+          <div class="section-label">DEMANDEZ VOTRE PILOTE</div>
+          <h2 style="font-size:26px;margin-bottom:8px;">Lancez votre pilote gratuit</h2>
+          <p style="color:var(--text-secondary);font-size:14px;margin-bottom:32px;">Réponse sous 24h ouvrées. Aucun engagement. Aucun contrat à signer.</p>
+
+          <form class="etikid-form" action="mailto:contact@etik-id.fr" method="get">
+            <div class="form-group">
+              <label class="form-label">Votre prénom *</label>
+              <input type="text" class="form-input" placeholder="Jean-Pierre" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email professionnel *</label>
+              <input type="email" class="form-input" placeholder="j.pierre@syndic-exemple.fr" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Téléphone *</label>
+              <input type="tel" class="form-input" placeholder="+33 6 XX XX XX XX" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Votre rôle *</label>
+              <select class="form-select" required>
+                <option value="">-- Sélectionnez votre profil --</option>
+                <option>Promoteur immobilier</option>
+                <option>Bailleur institutionnel / Organisme HLM</option>
+                <option>Syndic de copropriété</option>
+                <option>Gestionnaire / Régie</option>
+                <option>Administrateur de biens</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nombre de lots approximatif (résidence pilote) *</label>
+              <input type="number" class="form-input" placeholder="Ex : 32" min="1" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full btn-lg" style="margin-top:8px;">
+              → Je demande mon pilote gratuit
+            </button>
+            <p class="form-note">En soumettant ce formulaire, vous acceptez d'être contacté par ETIK-ID dans les 24 heures ouvrées. Aucun engagement, aucun contrat à signer. Données hébergées en France — RGPD compliant.</p>
+          </form>
+          <div class="form-success">
+            ✓ Votre demande a bien été envoyée !<br>
+            <span style="font-weight:400;font-size:14px;">Notre équipe vous contacte dans les 24h ouvrées.</span>
+          </div>
+
+          <div class="pilot-guarantees mt-24">
+            <div class="pilot-guarantee">Réponse sous 24h ouvrées</div>
+            <div class="pilot-guarantee">Aucun engagement de votre côté</div>
+            <div class="pilot-guarantee">Installation possible en 48h</div>
+            <div class="pilot-guarantee">RGPD compliant — données en France</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Côté droit : ce que comprend le pilote + contact direct -->
+      <div class="animate-on-scroll animate-delay-2">
+        <div class="section-label">LE PILOTE EN DÉTAIL</div>
+        <h2 style="font-size:24px;margin-bottom:8px;">Ce que comprend votre pilote</h2>
+        <p style="color:var(--text-secondary);font-size:14px;margin-bottom:32px;">Un processus cadré, rapide, et sans friction pour vous et vos équipes.</p>
+
+        <div class="pilot-include-step">
+          <div class="pilot-include-num">1</div>
+          <div class="pilot-include-text">
+            <h4>Étude rapide du besoin</h4>
+            <p>Analyse de votre résidence, des points d'identification existants, des contraintes terrain. En 15 minutes par téléphone ou visio.</p>
+          </div>
+        </div>
+        <div class="pilot-include-step">
+          <div class="pilot-include-num">2</div>
+          <div class="pilot-include-text">
+            <h4>Recommandation adaptée</h4>
+            <p>Périmètre de test, produits recommandés, planning d'installation proposé. Devis clair, sans surprises.</p>
+          </div>
+        </div>
+        <div class="pilot-include-step">
+          <div class="pilot-include-num">3</div>
+          <div class="pilot-include-text">
+            <h4>Installation en 48h</h4>
+            <p>Nos équipes gèrent tout sur site. Vous n'organisez rien. Résidence opérationnelle dès le lendemain.</p>
+          </div>
+        </div>
+        <div class="pilot-include-step">
+          <div class="pilot-include-num">4</div>
+          <div class="pilot-include-text">
+            <h4>Bilan après 30 jours</h4>
+            <p>Retours terrain, satisfaction des équipes, projection sur un déploiement plus large si pertinent. Vous décidez à partir de données réelles.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:40px;padding:28px;background:var(--green-pale);border-radius:var(--radius-md);">
+          <div style="font-size:13px;font-weight:700;color:var(--green-mid);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:12px;">Préférez nous appeler directement ?</div>
+          <a href="tel:+33667876531" style="font-size:18px;font-weight:700;color:var(--green-dark);display:block;margin-bottom:6px;">📞 +33 6 67 87 65 31</a>
+          <a href="mailto:b.christophe@etik-id.fr" style="font-size:14px;color:var(--green-mid);display:block;margin-bottom:12px;">b.christophe@etik-id.fr</a>
+          <p style="font-size:13px;color:var(--text-secondary);">Disponible lundi-vendredi, 8h-18h.<br>Réponse directe, pas de chatbot.</p>
+        </div>
+
+        <div style="margin-top:20px;padding:20px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-md);">
+          <div style="font-size:13px;font-weight:700;color:var(--green-mid);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px;">WhatsApp Business</div>
+          <a href="https://wa.me/33670920771" style="display:flex;align-items:center;gap:10px;color:var(--green-dark);font-weight:600;font-size:15px;">
+            <span style="font-size:22px;">💬</span> Écrire sur WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- À QUI S'ADRESSE LE PILOTE -->
+<section class="section" style="background:var(--bg-light);">
+  <div class="container">
+    <div class="text-center mb-48 animate-on-scroll">
+      <div class="section-label">CIBLES DU PILOTE</div>
+      <h2>À qui s'adresse ce pilote ?</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card animate-on-scroll">
+        <div style="font-size:32px;margin-bottom:16px;">📋</div>
+        <h3 style="margin-bottom:12px;">Syndics & Régies</h3>
+        <p style="font-size:14px;color:var(--text-secondary);">Testez sur une copropriété de votre portefeuille. Présentez les résultats en AG pour valider le déploiement.</p>
+        <a href="syndics.html" style="font-size:14px;font-weight:600;color:var(--green-mid);display:inline-block;margin-top:16px;">En savoir plus →</a>
+      </div>
+      <div class="card animate-on-scroll animate-delay-1">
+        <div style="font-size:32px;margin-bottom:16px;">🏢</div>
+        <h3 style="margin-bottom:12px;">Bailleurs & Organismes HLM</h3>
+        <p style="font-size:14px;color:var(--text-secondary);">Pilote sur une résidence de votre parc. Mesurez l'impact sur les rotations et les interventions terrain.</p>
+        <a href="bailleurs.html" style="font-size:14px;font-weight:600;color:var(--green-mid);display:inline-block;margin-top:16px;">En savoir plus →</a>
+      </div>
+      <div class="card animate-on-scroll animate-delay-2">
+        <div style="font-size:32px;margin-bottom:16px;">🔧</div>
+        <h3 style="margin-bottom:12px;">Promoteurs & Constructeurs</h3>
+        <p style="font-size:14px;color:var(--text-secondary);">Intégrez ETIK-ID sur votre prochain programme neuf. Zéro réserve signalétique le jour de la livraison.</p>
+        <a href="promoteurs.html" style="font-size:14px;font-weight:600;color:var(--green-mid);display:inline-block;margin-top:16px;">En savoir plus →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section">
+  <div class="container container-sm text-center">
+    <h2 style="color:white;font-size:clamp(24px,3.5vw,38px);">Prêt à tester sur votre résidence ?</h2>
+    <p style="color:rgba(255,255,255,0.7);font-size:16px;margin:16px 0 36px;">Une demande. Un appel. Une installation en 48h. Et vous constatez par vous-même.</p>
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="btn btn-white btn-lg">→ Remonter et remplir le formulaire</a>
+    <div class="cta-alt-link" style="margin-top:16px;">
+      Ou appelez directement : <a href="tel:+33667876531" style="color:rgba(255,255,255,0.85);font-weight:600;">+33 6 67 87 65 31</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="footer-logo-icon">E</div><div><div class="footer-logo-name">ETIK-ID</div><div class="footer-logo-tagline">L'ÉTIQUETTE INTELLIGENTE</div></div></div>
+        <p class="footer-desc">Le standard moderne de l'identification immobilière.</p>
+        <div class="footer-contact"><a href="tel:+33670920771">📞 +33 6 70 92 07 71</a><a href="mailto:contact@etik-id.fr">✉ contact@etik-id.fr</a></div>
+      </div>
+      <div><div class="footer-col-title">Solution</div><a href="solution.html" class="footer-link">Comment ça marche</a><a href="tarifs.html" class="footer-link">Tarifs</a><a href="pilote.html" class="footer-link">Pilote gratuit</a></div>
+      <div><div class="footer-col-title">Pour qui</div><a href="promoteurs.html" class="footer-link">Promoteurs</a><a href="bailleurs.html" class="footer-link">Bailleurs</a><a href="syndics.html" class="footer-link">Syndics</a></div>
+      <div><div class="footer-col-title">Contact</div><a href="contact.html" class="footer-link">Formulaire contact</a><a href="tel:+33670920771" class="footer-link">+33 6 70 92 07 71</a><a href="mailto:contact@etik-id.fr" class="footer-link">contact@etik-id.fr</a></div>
+      <div><div class="footer-col-title">Légal</div><a href="#" class="footer-link">CGU / CGV</a><a href="#" class="footer-link">Confidentialité</a><a href="#" class="footer-link">RGPD</a></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 ETIK-ID. Tous droits réservés.</div>
+      <div class="footer-badges"><span class="footer-badge">🇫🇷 Fabriqué en France</span><span class="footer-badge">🔒 Données hébergées en France</span><span class="footer-badge">✓ RGPD Compliant</span></div>
+    </div>
+  </div>
+</footer>
+<div class="mobile-cta-bar"><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" class="btn btn-primary" style="flex:1;">Remplir le formulaire</a><a href="tel:+33670920771" class="btn btn-secondary" style="padding:14px 18px;">📞</a></div>
+<script src="../js/main.js"></script>
+</body>
+</html>

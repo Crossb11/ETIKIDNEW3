@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarifs ETIK-ID — À partir de 69€/lot | Abonnement 3,90€/mois</title>
+  <meta name="description" content="Tarifs ETIK-ID détaillés. Fourniture seule, fourniture + pose, service complet. Abonnement gestion 3,90€/lot/mois. Simulateur de prix inclus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo"><div class="nav-logo-icon">E</div><div class="nav-logo-text"><div class="nav-logo-name">ETIK-ID</div><div class="nav-logo-tagline">L'Étiquette Intelligente</div></div></a>
+    <div class="nav-links"><a href="solution.html" class="nav-link">Solution</a><a href="tarifs.html" class="nav-link active">Tarifs</a><div class="nav-dropdown"><span class="nav-link" style="cursor:pointer;">Pour qui ▾</span><div class="nav-dropdown-menu"><a href="promoteurs.html" class="dropdown-item">🔧 Promoteurs</a><a href="bailleurs.html" class="dropdown-item">🏢 Bailleurs</a><a href="syndics.html" class="dropdown-item">📋 Syndics</a></div></div></div>
+    <div class="nav-actions"><a href="#" class="nav-login">Se connecter</a><a href="pilote.html" class="btn btn-primary">Demander un pilote →</a><button class="nav-hamburger"><span></span><span></span><span></span></button></div>
+  </div>
+</nav>
+<div class="nav-mobile-menu"><a href="../index.html" class="nav-mobile-link">Accueil</a><a href="solution.html" class="nav-mobile-link">Solution</a><a href="tarifs.html" class="nav-mobile-link">Tarifs</a><a href="promoteurs.html" class="nav-mobile-link">Promoteurs</a><a href="bailleurs.html" class="nav-mobile-link">Bailleurs</a><a href="syndics.html" class="nav-mobile-link">Syndics</a><div style="margin-top:16px;"><a href="pilote.html" class="btn btn-primary btn-full">Demander un pilote →</a></div></div>
+
+<!-- HERO TARIFS -->
+<section style="background:var(--green-dark);color:white;padding:140px 0 80px;">
+  <div class="container text-center">
+    <div class="animate-on-scroll">
+      <div class="section-label section-label-white">TARIFICATION</div>
+      <h1 style="color:white;margin-bottom:16px;">Tarification transparente.<br>Sans surprise.</h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:17px;max-width:560px;margin:0 auto;">
+        Une gamme simple, claire, lisible. L'investissement est connu avant de commencer.
+        Aucun frais caché.
+      </p>
+      <div style="font-size:42px;font-weight:800;color:var(--green-light);margin-top:32px;">
+        À partir de <span>69 €</span>
+        <span style="font-size:20px;font-weight:400;color:rgba(255,255,255,0.7);"> / lot</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIMULATEUR -->
+<section class="section" style="background:var(--bg-light);">
+  <div class="container container-sm">
+    <div class="animate-on-scroll">
+      <div class="text-center mb-32">
+        <div class="section-label">SIMULATEUR</div>
+        <h2>Calculez votre investissement</h2>
+        <p style="color:var(--text-secondary);font-size:15px;margin-top:8px;">Ajustez le nombre de lots pour voir une estimation immédiate.</p>
+      </div>
+      <div class="simulator">
+        <div class="simulator-title">Ma résidence</div>
+        <div class="sim-label">
+          <span>Nombre de lots</span>
+          <strong id="lots-count" style="color:var(--green-dark);font-size:20px;">30</strong>
+        </div>
+        <input type="range" id="lots-slider" class="sim-slider" min="10" max="500" value="30" step="5">
+        <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text-secondary);margin-top:4px;">
+          <span>10 lots</span><span>500 lots</span>
+        </div>
+        <div class="sim-results">
+          <div class="sim-result">
+            <div class="sim-result-value" id="sim-fourni">2 070 €</div>
+            <div class="sim-result-label">Fourniture seule<br><small style="color:var(--text-secondary);">à partir de</small></div>
+          </div>
+          <div class="sim-result" style="background:var(--green-dark);color:white;">
+            <div class="sim-result-value" style="color:var(--green-light);" id="sim-pose">2 670 €</div>
+            <div class="sim-result-label" style="color:rgba(255,255,255,0.8);">Fourniture + Pose<br><small>recommandé</small></div>
+          </div>
+          <div class="sim-result">
+            <div class="sim-result-value" id="sim-abonnement">117 €/mois</div>
+            <div class="sim-result-label">Abonnement gestion<br><small style="color:var(--text-secondary);">à partir de</small></div>
+          </div>
+        </div>
+        <div style="margin-top:28px;text-align:center;">
+          <a href="pilote.html" class="btn btn-primary btn-lg">→ Obtenir un devis précis</a>
+          <p style="font-size:12px;color:var(--text-secondary);margin-top:12px;">Ces estimations sont indicatives. Le devis final tient compte de votre configuration exacte.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRILLE TARIFAIRE COMPLÈTE -->
+<section class="section">
+  <div class="container">
+    <div class="text-center mb-48 animate-on-scroll">
+      <div class="section-label">LES OFFRES</div>
+      <h2>Choisissez le niveau d'accompagnement<br>qui vous correspond.</h2>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card animate-on-scroll">
+        <div class="pricing-name">Offre 1</div>
+        <div class="pricing-title">Fourniture Seule</div>
+        <div class="pricing-subtitle">L'essentiel pour démarrer</div>
+        <ul class="pricing-features">
+          <li>Plaques physiques premium par lot</li>
+          <li>QR Code sécurisé et unique par plaque</li>
+          <li>Accès à la plateforme de gestion</li>
+          <li>Idéal pour programmes neufs déjà organisés</li>
+          <li>Documentation d'installation incluse</li>
+        </ul>
+        <div class="pricing-price">À partir de <strong>69 € / lot</strong></div>
+        <a href="pilote.html" class="btn btn-secondary btn-full">Demander un devis</a>
+      </div>
+
+      <div class="pricing-card featured animate-on-scroll animate-delay-1">
+        <div class="pricing-featured-badge">★ RECOMMANDÉ</div>
+        <div class="pricing-name">Offre 2</div>
+        <div class="pricing-title">Fourniture + Pose</div>
+        <div class="pricing-subtitle">Sérénité absolue — clé en main</div>
+        <ul class="pricing-features">
+          <li>Fourniture complète</li>
+          <li>Nettoyage des supports existants</li>
+          <li>Pose par nos équipes spécialisées</li>
+          <li>Résidence opérationnelle en 48h</li>
+          <li>Accès à la plateforme de gestion</li>
+          <li>Garantie installation 12 mois</li>
+        </ul>
+        <div class="pricing-price" style="font-size:24px;color:var(--green-dark);">À partir de <strong>69 € / lot</strong></div>
+        <a href="pilote.html" class="btn btn-primary btn-full">Demander un devis</a>
+      </div>
+
+      <div class="pricing-card animate-on-scroll animate-delay-2">
+        <div class="pricing-name">Offre 3</div>
+        <div class="pricing-title">Service Complet</div>
+        <div class="pricing-subtitle">Gestion totale de A à Z</div>
+        <ul class="pricing-features">
+          <li>Fourniture + Pose</li>
+          <li>Récupération des données résidents</li>
+          <li>Saisie complète de l'annuaire digital</li>
+          <li>Contrôle qualité final sur site</li>
+          <li>Ajustements inclus sous 30 jours</li>
+          <li>Formation de vos gestionnaires</li>
+        </ul>
+        <div class="pricing-price">Tarif sur devis selon projet</div>
+        <a href="pilote.html" class="btn btn-secondary btn-full">Demander un devis</a>
+      </div>
+    </div>
+
+    <!-- Abonnement -->
+    <div class="subscription-box animate-on-scroll">
+      <div class="section-label section-label-white">GESTION ÉVOLUTIVE</div>
+      <h3 style="color:white;margin:16px 0 8px;font-size:26px;">Abonnement mensuel — L'essentiel pour durer</h3>
+      <p style="color:rgba(255,255,255,0.7);font-size:15px;max-width:560px;margin:0 auto 28px;">
+        L'achat initial est un investissement ponctuel. L'abonnement en fait un outil de gestion permanent.
+      </p>
+      <div class="sub-price-row">
+        <div>
+          <div class="sub-price">3,90 €</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.6);">/lot/mois</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.5);margin-top:2px;">30 lots = 117 €/mois</div>
+        </div>
+        <div class="sub-price-sep">ou</div>
+        <div>
+          <div class="sub-price">42 €</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.6);">/lot/an</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.5);margin-top:2px;">30 lots = 1 260 €/an</div>
+        </div>
+      </div>
+      <div class="sub-features">
+        <div class="sub-feature"><strong>Mises à jour illimitées</strong>Noms, étages, numéros — tous les changements gérés à distance en 30 secondes.</div>
+        <div class="sub-feature"><strong>Arrivées & départs</strong>Gestion fluide des rotations. Aucune intervention terrain requise.</div>
+        <div class="sub-feature"><strong>Support prioritaire</strong>Accès direct à notre équipe. Réponse sous 4h ouvrées garantie.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCE PRIX -->
+<section class="section" style="background:var(--bg-light);">
+  <div class="container container-sm">
+    <div class="animate-on-scroll">
+      <div class="section-label">CLARTÉ TOTALE</div>
+      <h2 style="font-size:28px;">Pourquoi nos prix ne sont pas "low cost".</h2>
+      <p style="color:var(--text-secondary);font-size:16px;margin:16px 0 32px;line-height:1.8;">
+        Nous utilisons des matériaux durables et une technologie QR sécurisée. Notre concurrent réel n'est pas une plaque bon marché — c'est le coût caché de la mauvaise gestion : erreurs, déplacements, image dégradée.
+      </p>
+      <div class="grid-2" style="gap:24px;">
+        <div style="padding:24px;background:white;border-radius:var(--radius-md);border:1px solid var(--border);">
+          <div style="font-size:28px;margin-bottom:12px;">🏆</div>
+          <h3 style="font-size:16px;margin-bottom:8px;">La 100ème plaque = identique à la 1ère</h3>
+          <p style="font-size:14px;color:var(--text-secondary);">Zéro dégradation visuelle dans le temps. Matériaux résistants aux conditions extérieures.</p>
+        </div>
+        <div style="padding:24px;background:white;border-radius:var(--radius-md);border:1px solid var(--border);">
+          <div style="font-size:28px;margin-bottom:12px;">⚡</div>
+          <h3 style="font-size:16px;margin-bottom:8px;">Coût total inférieur à l'alternative</h3>
+          <p style="font-size:14px;color:var(--text-secondary);">Le vrai calcul inclut les interventions évitées, le temps gagné, les appels supprimés.</p>
+        </div>
+        <div style="padding:24px;background:white;border-radius:var(--radius-md);border:1px solid var(--border);">
+          <div style="font-size:28px;margin-bottom:12px;">🔒</div>
+          <h3 style="font-size:16px;margin-bottom:8px;">QR Code sécurisé et pérenne</h3>
+          <p style="font-size:14px;color:var(--text-secondary);">Technologie QR cryptée, données hébergées en France, conformité RGPD garantie.</p>
+        </div>
+        <div style="padding:24px;background:white;border-radius:var(--radius-md);border:1px solid var(--border);">
+          <div style="font-size:28px;margin-bottom:12px;">📍</div>
+          <h3 style="font-size:16px;margin-bottom:8px;">Fabriqué en France</h3>
+          <p style="font-size:14px;color:var(--text-secondary);">Contrôle qualité strict. Délais maîtrisés. Pas de dépendance à des approvisionnements incertains.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ TARIFS -->
+<section class="section">
+  <div class="container container-sm">
+    <div class="text-center mb-48 animate-on-scroll">
+      <h2>Questions sur la tarification</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item animate-on-scroll">
+        <button class="faq-question">Le prix affiché est-il vraiment tout inclus ? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Pour les offres Fourniture + Pose et Service Complet, oui. Le prix comprend la fourniture du matériel, l'installation sur site, le nettoyage des supports existants et l'accès à la plateforme de gestion. Le seul coût additionnel est l'abonnement mensuel si vous souhaitez la gestion à distance des mises à jour.</p></div>
+      </div>
+      <div class="faq-item animate-on-scroll">
+        <button class="faq-question">Y a-t-il des frais de résiliation ? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Non. L'abonnement est sans engagement de durée minimum (au-delà de la première mensualité). Vous pouvez arrêter à tout moment. Les plaques physiques restent en place — elles sont votre propriété dès l'installation.</p></div>
+      </div>
+      <div class="faq-item animate-on-scroll">
+        <button class="faq-question">Proposez-vous des tarifs dégressifs pour les grands parcs ? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>Oui. Pour les parcs de plus de 200 lots, nous proposons des tarifs dégressifs dans le cadre de contrats-cadres. Contactez notre équipe commerciale pour une proposition adaptée à votre volume.</p></div>
+      </div>
+      <div class="faq-item animate-on-scroll">
+        <button class="faq-question">Peut-on commencer par un seul immeuble et étendre ensuite ? <span class="faq-chevron">▾</span></button>
+        <div class="faq-answer"><p>C'est même notre recommandation. Le pilote sur un immeuble vous permet de valider l'impact avant tout déploiement massif. La tarification s'adapte ensuite au volume global de votre parc.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section">
+  <div class="container container-sm text-center">
+    <div class="animate-on-scroll">
+      <h2 style="color:white;">Prêt à démarrer ?</h2>
+      <p style="color:rgba(255,255,255,0.7);font-size:16px;margin:16px 0 36px;">Commencez par un pilote. Un échange de 15 minutes suffit pour chiffrer précisément votre projet.</p>
+      <a href="pilote.html" class="btn btn-white btn-lg">→ Demander un devis précis</a>
+      <div class="cta-alt-link" style="margin-top:16px;">
+        <a href="tel:+33667876531" style="color:rgba(255,255,255,0.85);">📞 +33 6 67 87 65 31</a> |
+        <a href="mailto:b.christophe@etik-id.fr" style="color:rgba(255,255,255,0.85);">b.christophe@etik-id.fr</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><div class="footer-logo"><div class="footer-logo-icon">E</div><div><div class="footer-logo-name">ETIK-ID</div><div class="footer-logo-tagline">L'ÉTIQUETTE INTELLIGENTE</div></div></div><p class="footer-desc">Le standard moderne de l'identification immobilière.</p><div class="footer-contact"><a href="tel:+33670920771">📞 +33 6 70 92 07 71</a><a href="mailto:contact@etik-id.fr">✉ contact@etik-id.fr</a></div></div><div><div class="footer-col-title">Solution</div><a href="solution.html" class="footer-link">Comment ça marche</a><a href="tarifs.html" class="footer-link">Tarifs</a><a href="pilote.html" class="footer-link">Pilote gratuit</a></div><div><div class="footer-col-title">Pour qui</div><a href="promoteurs.html" class="footer-link">Promoteurs</a><a href="bailleurs.html" class="footer-link">Bailleurs</a><a href="syndics.html" class="footer-link">Syndics</a></div><div><div class="footer-col-title">Contact</div><a href="contact.html" class="footer-link">Formulaire</a><a href="tel:+33670920771" class="footer-link">+33 6 70 92 07 71</a></div><div><div class="footer-col-title">Légal</div><a href="#" class="footer-link">CGU / CGV</a><a href="#" class="footer-link">Confidentialité</a><a href="#" class="footer-link">RGPD</a></div></div><div class="footer-bottom"><div>© 2026 ETIK-ID. Tous droits réservés.</div><div class="footer-badges"><span class="footer-badge">🇫🇷 Fabriqué en France</span><span class="footer-badge">🔒 Données en France</span><span class="footer-badge">✓ RGPD</span></div></div></div></footer>
+<div class="mobile-cta-bar"><a href="pilote.html" class="btn btn-primary" style="flex:1;">Obtenir un devis</a><a href="tel:+33670920771" class="btn btn-secondary" style="padding:14px 18px;">📞</a></div>
+<script src="../js/main.js"></script>
+</body>
+</html>
